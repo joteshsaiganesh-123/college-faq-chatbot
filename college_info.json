@@ -1,0 +1,21 @@
+{
+    "college_name": "ANURAG UNIVERSITY",
+    "location": "Hyderabad, Telangana",
+    "HOD": "Dr. RAJASHEKAR ",
+    "departments": ["Computer Science", "Electronics", "Mechanical", "Civil"],
+    "fee_structure": {
+        "tuition_fee": "80,000 per year",
+        "hostel_fee": "60,000 per year",
+        "exam_fee": "2,000 per semester"
+    },
+    "exam_schedule": {
+        "mid_exams": "October and March",
+        "end_exams": "November and April"
+    },
+    "timings": {
+        "college": "9:00 AM to 4:30 PM",
+        "library": "8:00 AM to 6:00 PM"
+    },
+    "facilities": ["Library", "Hostel", "Sports Ground", "WiFi Campus", "Canteen"],
+    "attendance_requirement": "75% minimum attendance required"
+}
